@@ -1,0 +1,6 @@
+timestamp_sec,led_track_id,intensity
+0.000,track_0,180
+0.000,track_1,190
+0.010,track_0,175
+0.010,track_1,30
+...
